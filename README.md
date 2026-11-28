@@ -38,4 +38,4 @@ The spec and the RFCs are licensed under [CC BY 4.0](LICENSE). See [how OPEN is 
 
 ## Contributing
 
-Read the [contributing guide](https://github.com/openpickleball/.github/blob/main/CONTRIBUTING.md) first. Every commit needs a DCO sign-off (`git commit -s`). Do not put real player names, contact details, or match histories in an RFC or its evidence. Use made-up or properly de-identified data.
+Read the [contributing guide](https://github.com/openpickleball/.github/blob/main/CONTRIBUTING.md) first. Every commit needs a DCO sign-off (`git commit -s`). If you use AI tools, follow the guide's [AI-assisted contributions](https://github.com/openpickleball/.github/blob/main/CONTRIBUTING.md#ai-assisted-contributions) section. Do not put real player names, contact details, or match histories in an RFC or its evidence. Use made-up or properly de-identified data.
