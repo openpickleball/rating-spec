@@ -1,0 +1,116 @@
+# How OPEN ratings work
+
+This page explains, in plain language, how a pickleball rating from OPEN would be calculated, what it can't tell you, and what is still undecided.
+
+> **This describes a proposal, not an official rating.** No official version of the spec exists yet, and no OPEN rating is live. The full proposal is [RFC 0012](https://github.com/openpickleball/rating-spec/pull/12), and anyone can comment on it. If this page and the RFC disagree, the RFC is right. Any rating you see in the OPEN app today is a demonstration.
+
+## The short version
+
+- **Your rating moves when a score is better or worse than expected.** Winning by itself doesn't move it. You can win and lose a little rating.
+- **You have two ratings:** singles and overall doubles. Each runs from 2.0 to 8.0, and everyone starts at 3.5.
+- **Reliability says how much to trust a rating.** It goes from 0 to 100 and is shown next to the rating.
+- **The evidence so far is thin.** It comes from one club, and [the method has known weaknesses](#what-we-know-is-weak).
+- **You can check the method.** The code, every number it uses, the evaluation report, and the open decisions are public. The [weak points](#what-we-know-is-weak) say what you can't check yet.
+
+## What moves your rating
+
+Before a match counts, the engine (the program that calculates ratings) compares the two teams' ratings. A doubles team's rating is the average of its two players. The gap between the teams gives the share of points each should win:
+
+| The stronger team is ahead by | It should win about |
+| --- | --- |
+| 0 (even teams) | 50% of the points |
+| 0.25 | 64% of the points |
+| 0.5 | 76% of the points |
+| 1.0 | 91% of the points |
+
+This is a share of the points, **not the chance of winning the match**.
+
+Then it looks at the real score. A team that won a bigger share than expected goes up, and the other team goes down.
+
+### Why did my rating go down when we won?
+
+Because you were expected to win by more. Say your team is rated 0.5 higher, so you should win about 76% of the points in a game to 11:
+
+| Final score | Your share of the points | Your rating |
+| --- | --- | --- |
+| 11-2 | 85% | Goes up |
+| 11-3 | 79% | Goes up slightly |
+| 11-4 | 73% | Goes down slightly |
+| 11-9 | 55% | Goes down |
+
+It works the other way too. Lose 9-11 to that stronger team and your rating goes up.
+
+### How far it moves
+
+- **New players move faster.** The engine is less sure about them, so each match counts for more. If four new players finish a league match 11-7, the winners go from 3.50 to about 3.55 and the others to about 3.45. For someone who has played many matches and plays often, one match usually moves it by a few hundredths at most.
+- **More trusted matches count for more.** Tournament matches count fully, league matches at 0.9, other verified matches at 0.75, and matches players report themselves at 0.4.
+- **Longer matches count for a bit more**, up to a limit.
+- **Time off doesn't lower your rating.** It does lower your reliability, and your first matches back can move your rating more.
+
+A mixed, men's, or women's doubles match counts toward your overall doubles rating. Those three also get their own numbers, but they are statistics and not OPEN ratings.
+
+## What reliability means
+
+Reliability goes up as you play more, and as you play with and against more different people. It goes down when you stop playing. It never changes your rating.
+
+Until you have 3 verified matches in singles or in doubles, that rating's reliability stays below 60, however many matches you report yourself. A verified match is a tournament, league, or other match sent in by a verified organizer or an approved app.
+
+A high reliability doesn't mean a rating is right. See [what we know is weak](#what-we-know-is-weak).
+
+## Which matches count
+
+A match counts when it is finished, confirmed, and made up of games to 11, 15, or 21. These don't count:
+
+- a match with games to any other score, such as 7 or 9
+- a match that ended in a forfeit or a retirement
+- a match that is disputed or voided
+- a match on hold because it looks like a duplicate
+- a match you reported yourself, until a player from each team has confirmed it
+
+Repeating a self-reported match between the same two teams within 90 days counts for half as much each time. After four, more of them don't count. All kinds of doubles share one count, and singles has its own.
+
+If a match is disputed or voided after it was rated, its effect stays until the next full recalculation. OPEN rebuilds every rating this way from the whole match record. Between those, new matches can update your rating, but the result is labeled provisional.
+
+## What a rating can't tell you
+
+- **It isn't a chance of winning.** It predicts a share of the points.
+- **It only compares players who are connected.** If two clubs never play each other, a 4.0 in one may not equal a 4.0 in the other.
+- **It isn't converted from another rating system.** Everyone starts at 3.5.
+
+## What we know is weak
+
+- **The test data came from one club:** 1,601 doubles matches among 189 players. Nothing shows yet how well this works for singles, for rally scoring, or across many clubs.
+- **The proposed settings aren't proven better.** They showed no measurable gain in accuracy over the engine's placeholder settings. Many of the numbers are starting guesses that haven't been tuned.
+- **Predictions are worst for new players.** In a small sample, they were no better than a coin flip.
+- **Partners who always play together get the same rating**, if they started together. The engine can't tell which of them is stronger.
+- **Losing on purpose isn't detected.**
+- **People working together can inflate a rating** by sending in made-up matches. Self-reported matches have a limit, which slows this down but doesn't stop it. Made-up league matches have no limit, so they can do much more.
+- **The proposed settings make cheating pay more.** They move ratings faster than the placeholder settings, so in simulations, losing on purpose and inflating a rating had 1.9 to 2.6 times the effect.
+- **A group that plays only among itself can look reliable** while its average rating stays near 3.5, whatever its real level.
+- **Nobody outside the project has reviewed the results**, and the test plan wasn't published before the tests ran, so you can't check what was fixed in advance.
+- **The tests ran on older versions of the engine**, not on version 1.1.0, which is the one proposed.
+
+The full results, limits first, are in the [evaluation writeup](https://github.com/openpickleball/evaluation/blob/main/writeup.md).
+
+## What is still undecided
+
+A governing board makes the final decisions, and it hasn't been seated yet. Until it votes, no rating is official. It will decide:
+
+1. Whether to spread ratings further apart, and lower the 2.0 minimum to make room.
+2. Which changes make a new major version of the spec.
+3. What happens when a security fix to the engine can't wait for a vote.
+4. When to vote. The recommendation is to wait until the engine has been tuned on real matches from OPEN's [pilot](https://github.com/openpickleball/.github/blob/main/PILOT.md).
+5. How much evidence a change needs.
+
+## Check it yourself, or tell us we're wrong
+
+- **Comment on the proposal:** [RFC 0012](https://github.com/openpickleball/rating-spec/pull/12). You don't need to know the math. "This part makes no sense" is useful. Please leave out real players' names, contact details, and match histories.
+- **Read the math:** [every equation](https://github.com/openpickleball/engine/blob/v1.1.0/docs/model.md), with the function that computes it.
+- **See the numbers it uses:** [the parameter list](https://github.com/openpickleball/engine/blob/v1.1.0/PARAMETERS.md), with where each came from.
+- **Run it:** the [engine](https://github.com/openpickleball/engine) is free and open source.
+
+### Who can see matches
+
+The match data behind the evaluation isn't public, because it is real people's match history. That is separate from the OPEN app: anyone signed in to the app can see a player's confirmed matches, singles and doubles ratings, and rating history. That includes players aged 13 to 17, and there is no setting to hide them.
+
+The examples on this page come from engine 1.1.0 with parameter set `v1`, the versions RFC 0012 proposes. OPEN's own service still runs engine 1.0.0, which doesn't have the reliability limit described above and counts repeated self-reported matches less strictly.
