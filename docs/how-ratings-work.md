@@ -2,7 +2,7 @@
 
 This page explains, in plain language, how a pickleball rating from OPEN would be calculated, what it can't tell you, and what is still undecided.
 
-> **This describes a proposal, not an official rating.** No official version of the spec exists yet, and no OPEN rating is live. The full proposal is [RFC 0012](https://github.com/openpickleball/rating-spec/pull/12), and anyone can comment on it. If this page and the RFC disagree, the RFC is right. Any rating you see in the OPEN app today is a demonstration.
+> **This describes a proposal, not an official rating.** No official version of the spec exists yet, and no OPEN rating is live. The full proposal is [RFC 0012](../rfcs/0012-spec-1-0-0.md). If this page and the RFC disagree, the RFC is right. Any rating you see in the OPEN app today is a demonstration.
 
 ## The short version
 
@@ -88,7 +88,7 @@ If a match is disputed or voided after it was rated, its effect stays until the 
 - **The proposed settings make cheating pay more.** They move ratings faster than the placeholder settings, so in simulations, losing on purpose and inflating a rating had 1.9 to 2.6 times the effect.
 - **A group that plays only among itself can look reliable** while its average rating stays near 3.5, whatever its real level.
 - **Nobody outside the project has reviewed the results**, and the test plan wasn't published before the tests ran, so you can't check what was fixed in advance.
-- **The tests ran on older versions of the engine**, not on version 1.1.0, which is the one proposed.
+- **The tests on real matches ran on older versions of the engine**, not on version 1.1.0, which is the one proposed. The simulations, and the checks that compare the evaluation's code with its original numbers, give the same results on 1.1.0.
 
 The full results, limits first, are in the [evaluation writeup](https://github.com/openpickleball/evaluation/blob/main/writeup.md).
 
@@ -102,9 +102,9 @@ A governing board makes the final decisions, and it hasn't been seated yet. Unti
 4. When to vote. The recommendation is to wait until the engine has been tuned on real matches from OPEN's [pilot](https://github.com/openpickleball/.github/blob/main/PILOT.md).
 5. How much evidence a change needs.
 
-## Check it yourself, or tell us we're wrong
+## Check it yourself
 
-- **Comment on the proposal:** [RFC 0012](https://github.com/openpickleball/rating-spec/pull/12). You don't need to know the math. "This part makes no sense" is useful. Please leave out real players' names, contact details, and match histories.
+- **Read the proposal:** [RFC 0012](../rfcs/0012-spec-1-0-0.md) is the full text, with every open decision.
 - **Read the math:** [every equation](https://github.com/openpickleball/engine/blob/v1.1.0/docs/model.md), with the function that computes it.
 - **See the numbers it uses:** [the parameter list](https://github.com/openpickleball/engine/blob/v1.1.0/PARAMETERS.md), with where each came from.
 - **Run it:** the [engine](https://github.com/openpickleball/engine) is free and open source.
@@ -113,4 +113,4 @@ A governing board makes the final decisions, and it hasn't been seated yet. Unti
 
 The match data behind the evaluation isn't public, because it is real people's match history. That is separate from the OPEN app: anyone signed in to the app can see a player's confirmed matches, singles and doubles ratings, and rating history. That includes players aged 13 to 17, and there is no setting to hide them.
 
-The examples on this page come from engine 1.1.0 with parameter set `v1`, the versions RFC 0012 proposes. OPEN's own service still runs engine 1.0.0, which doesn't have the reliability limit described above and counts repeated self-reported matches less strictly.
+The examples on this page come from engine 1.1.0 with parameter set `v1`, the versions RFC 0012 proposes. The code of OPEN's own service has moved to engine 1.1.0, but on 2026-12-26 the live service still ran 1.0.0, which doesn't have the reliability limit described above and counts repeated self-reported matches less strictly.
