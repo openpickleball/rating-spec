@@ -34,6 +34,7 @@ Domain skills: `humanizer`: invoke, for the changed prose. Django, API, React, E
   - Line 18: the reliability rule is in engine 1.1.0. The backend's code uses that release, but the live service still ran 1.0.0 on 2026-12-26.
   - Line 25: replace "so the public can comment on it now and the board can vote on it once it is seated" with "so the pilot can test it and the board can vote on it once it is seated".
   - Line 43: retitle to "The real-data results have not been rerun on engine 1.1.0." Add that the published simulations and the parity tests give the same numbers on both, linked at c014d42.
+  - Line 125: replace "so that people can comment on exact values now" with "so that people can check exact values now". Added during the work, because criterion 4 covers it and the grep does not find it.
   - Line 234: "Built in engine 1.1.0, not yet live in OPEN's service." Link the pin at da78209 and v0.2.0's pin of 1.0.0.
   - Line 321: replace "opens public comment early, on the method" with "puts the method and the rules, as well as the numbers, in writing before the pilot".
 - `docs/how-ratings-work.md`

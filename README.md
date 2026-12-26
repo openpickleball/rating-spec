@@ -4,12 +4,12 @@
 
 This repository holds the official rating spec for [OPEN](https://github.com/openpickleball), the Open Pickleball Evaluation Network, and the process for changing it.
 
-> **Status:** No official version of the spec exists yet, and no OPEN rating is live. The first version is proposed in [RFC 0012](https://github.com/openpickleball/rating-spec/pull/12), which is open for public comment. The [reference engine](https://github.com/openpickleball/engine) is the reference implementation of the OPEN rating method. Its outputs are not OPEN ratings.
+> **Status:** No official version of the spec exists yet, and no OPEN rating is live. The first version is proposed in [RFC 0012](rfcs/0012-spec-1-0-0.md), which is a draft. The [reference engine](https://github.com/openpickleball/engine) is the reference implementation of the OPEN rating method. Its outputs are not OPEN ratings.
 
 ## Start here
 
 - **[How OPEN ratings work](docs/how-ratings-work.md):** the proposal in plain language, including its known weaknesses and what is still undecided.
-- **[RFC 0012](https://github.com/openpickleball/rating-spec/pull/12):** the full proposal for spec 1.0.0. Comments are welcome from anyone.
+- **[RFC 0012](rfcs/0012-spec-1-0-0.md):** the full proposal for spec 1.0.0, still a draft.
 - **[The evaluation](https://github.com/openpickleball/evaluation/blob/main/writeup.md):** how the engine was tested, with the limits first.
 - **[The math](https://github.com/openpickleball/engine/blob/v1.1.0/docs/model.md):** every equation in engine 1.1.0, the version proposed.
 
