@@ -39,7 +39,7 @@ Domain skills: `humanizer`: invoke, for the changed prose. Django, API, React, E
   - Line 321: replace "opens public comment early, on the method" with "puts the method and the rules, as well as the numbers, in writing before the pilot".
 - `docs/how-ratings-work.md`
   - Line 5: link the RFC file and drop "and anyone can comment on it".
-  - "The tests ran on older versions of the engine" bullet: say the real-match tests did, and that the simulations and the parity tests (in plain words, the automatic checks on the evaluation's code) give the same results on 1.1.0.
+  - "The tests ran on older versions of the engine" bullet: say the real-match tests did, and that the simulations and the parity tests (in plain words, the checks that compare the evaluation's code with its original numbers) give the same results on 1.1.0.
   - Lines 105 and 107: retitle the section "Check it yourself" and replace the comment bullet with "Read the proposal", linking the file.
   - Line 116: keep it true. Say the live service still ran 1.0.0 on 2026-12-26 and that the move to 1.1.0 is built but not deployed.
 - `README.md`, lines 7 and 12: link the file, say the RFC is a draft, and drop both calls for comment.
