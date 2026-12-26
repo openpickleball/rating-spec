@@ -88,7 +88,7 @@ If a match is disputed or voided after it was rated, its effect stays until the 
 - **The proposed settings make cheating pay more.** They move ratings faster than the placeholder settings, so in simulations, losing on purpose and inflating a rating had 1.9 to 2.6 times the effect.
 - **A group that plays only among itself can look reliable** while its average rating stays near 3.5, whatever its real level.
 - **Nobody outside the project has reviewed the results**, and the test plan wasn't published before the tests ran, so you can't check what was fixed in advance.
-- **The tests on real matches ran on older versions of the engine**, not on version 1.1.0, which is the one proposed. The simulations give the same results on 1.1.0.
+- **The tests on real matches ran on older versions of the engine**, not on version 1.1.0, which is the one proposed. The simulations, and the automatic checks on the evaluation's code, give the same results on 1.1.0.
 
 The full results, limits first, are in the [evaluation writeup](https://github.com/openpickleball/evaluation/blob/main/writeup.md).
 
