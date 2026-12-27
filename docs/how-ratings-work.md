@@ -69,7 +69,7 @@ A match counts when it is finished, confirmed, and made up of games to 11, 15, o
 
 Repeating a self-reported match between the same two teams within 90 days counts for half as much each time. After four, more of them don't count. All kinds of doubles share one count, and singles has its own.
 
-If a match is disputed or voided after it was rated, its effect stays until the next full recalculation. OPEN rebuilds every rating this way from the whole match record. Between those, new matches can update your rating, but the result is labeled provisional.
+If a match is disputed or voided after it was rated, its effect stays until the next full recalculation. OPEN rebuilds every rating this way from the whole match record. Between those, new matches can update your rating, and it can still change at the next full recalculation. During the pilot, the label on your rating ("Pilot rating", or "Demonstration" in older versions) means that it can still change.
 
 ## What a rating can't tell you
 
