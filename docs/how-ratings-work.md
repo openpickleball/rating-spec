@@ -3,6 +3,8 @@
 This page explains, in plain language, how a pickleball rating from OPEN would be calculated, what it can't tell you, and what is still undecided.
 
 > **This describes a proposal, not an official rating.** No official version of the spec exists yet, and no OPEN rating is live. The full proposal is [RFC 0012](../rfcs/0012-spec-1-0-0.md). If this page and the RFC disagree, the RFC is right. Any rating you see in the OPEN app today is a demonstration.
+>
+> **The pilot will use different numbers.** It starts everyone at 3.0, not 3.5, and a rating gap means something else. See [what the pilot runs](pilot-method.md).
 
 ## The short version
 
