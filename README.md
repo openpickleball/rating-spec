@@ -12,7 +12,7 @@ This repository holds the official rating spec for [OPEN](https://github.com/ope
 - **[What the pilot runs](docs/pilot-method.md):** the exact engine and settings behind OPEN's pilot ratings, which are not official.
 - **[RFC 0012](rfcs/0012-spec-1-0-0.md):** the full proposal for spec 1.0.0, still a draft.
 - **[The evaluation](https://github.com/openpickleball/evaluation/blob/main/writeup.md):** how the engine was tested, with the limits first.
-- **[The math](https://github.com/openpickleball/engine/blob/v1.1.0/docs/model.md):** every equation in engine 1.1.0, the version proposed.
+- **[The math](https://github.com/openpickleball/engine/blob/v1.2.0/docs/model.md):** every equation in engine 1.2.0, the version proposed.
 
 ## What the spec is
 

@@ -4,7 +4,7 @@ This page explains, in plain language, how OPEN plans to calculate pickleball ra
 
 > **These are not official ratings.** No official version of the spec exists yet, and no OPEN rating is live. Any rating you see in the OPEN app is a pilot rating, for testing.
 >
-> **The numbers here are the ones planned for the pilot:** engine 1.2.0 with parameter set `v2`. [What the pilot runs](pilot-method.md) says what is live now. The proposal for the first official spec, [RFC 0012](../rfcs/0012-spec-1-0-0.md), still uses the older set `v1`, where everyone starts at 3.5 and a rating gap means something else.
+> **The numbers here are the ones planned for the pilot:** engine 1.2.0 with parameter set `v2`. [What the pilot runs](pilot-method.md) says what is live now. [RFC 0012](../rfcs/0012-spec-1-0-0.md), the draft of the first official spec, proposes the same engine and settings. If this page and the RFC disagree about the proposal, the RFC is right.
 
 ## The short version
 
@@ -102,7 +102,7 @@ The full results, limits first, are in the [evaluation writeup](https://github.c
 
 A governing board makes the final decisions, and it hasn't been seated yet. Until it votes, no rating is official. It will decide:
 
-1. Whether to spread ratings further apart than RFC 0012 does, and lower its 2.0 minimum to make room. The settings planned for the pilot do both.
+1. Whether to accept what the numbers mean: a 1.0 gap as about 11-4, the start at 3.0, the range, and how ratings below 2.5 are shown.
 2. Which changes make a new major version of the spec.
 3. What happens when a security fix to the engine can't wait for a vote.
 4. When to vote. The recommendation is to wait until the engine has been tuned on real matches from OPEN's [pilot](https://github.com/openpickleball/.github/blob/main/PILOT.md).

@@ -35,9 +35,11 @@ The plan is to release `v2` [before the pilot opens and before any match counts]
 
 - **No rating is shown below 2.0.** The engine keeps ratings down to 0.0. One below 2.5 is [shown higher](https://github.com/openpickleball/engine/blob/v1.2.0/docs/model.md#the-shown-rating) than the engine has it, so the table holds only for ratings of 2.5 and up.
 
-## How this differs from the proposed spec
+## How this relates to the proposed spec
 
-[RFC 0012](../rfcs/0012-spec-1-0-0.md), the draft of spec 1.0.0, describes engine 1.1.0 with `v1`. There, everyone starts at 3.5 and a gap of 1.0 means about 91% of the points.
+[RFC 0012](../rfcs/0012-spec-1-0-0.md), the draft of spec 1.0.0, proposes the same engine and parameter set. It approves nothing: the board can still change or decline it.
+
+The draft used `v1` until December 31, 2026. Under `v1`, everyone starts at 3.5 and a gap of 1.0 means about 91% of the points.
 
 `v2` is `v1` in different units. It is not more accurate: until a rating reaches an end of the scale, both make the same predictions. Never compare a `v1` rating with a `v2` one.
 
