@@ -9,6 +9,7 @@ This repository holds the official rating spec for [OPEN](https://github.com/ope
 ## Start here
 
 - **[How OPEN ratings work](docs/how-ratings-work.md):** the proposal in plain language, including its known weaknesses and what is still undecided.
+- **[What the pilot runs](docs/pilot-method.md):** the exact engine and settings behind OPEN's pilot ratings, which are not official.
 - **[RFC 0012](rfcs/0012-spec-1-0-0.md):** the full proposal for spec 1.0.0, still a draft.
 - **[The evaluation](https://github.com/openpickleball/evaluation/blob/main/writeup.md):** how the engine was tested, with the limits first.
 - **[The math](https://github.com/openpickleball/engine/blob/v1.1.0/docs/model.md):** every equation in engine 1.1.0, the version proposed.
@@ -22,6 +23,7 @@ The spec says how an OPEN rating is calculated: the inputs it uses, the math, th
 | Path | What it holds |
 | --- | --- |
 | `docs/how-ratings-work.md` | A plain-language guide to the proposed method |
+| `docs/pilot-method.md` | The engine and settings the pilot uses, which are not a spec version |
 | `spec/` | The spec itself, one file per published version |
 | `rfcs/` | Proposals to change the spec, numbered in order |
 | `CHANGELOG.md` | Every published version and what changed |
