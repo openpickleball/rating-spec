@@ -15,3 +15,5 @@ A declined RFC is merged too, marked as declined, so the record stays complete.
 ## What does not need an RFC
 
 Typo fixes and wording clarifications with no effect on any rating are patch changes. They need a pull request and review, but not an RFC.
+
+[Pilot specs](../pilot/README.md) do not need one either. They record what OPEN's pilot runs, and they are not versions of the official spec.
