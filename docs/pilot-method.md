@@ -37,7 +37,7 @@ The plan is to release `v2` [before the pilot opens and before any match counts]
 
 ## How this differs from the proposed spec
 
-[RFC 0012](../rfcs/0012-spec-1-0-0.md), the draft of spec 1.0.0, and the guide to [how OPEN ratings work](how-ratings-work.md) both describe engine 1.1.0 with `v1`. There, everyone starts at 3.5 and a gap of 1.0 means about 91% of the points.
+[RFC 0012](../rfcs/0012-spec-1-0-0.md), the draft of spec 1.0.0, describes engine 1.1.0 with `v1`. There, everyone starts at 3.5 and a gap of 1.0 means about 91% of the points.
 
 `v2` is `v1` in different units. It is not more accurate: until a rating reaches an end of the scale, both make the same predictions. Never compare a `v1` rating with a `v2` one.
 
@@ -48,7 +48,7 @@ The plan is to release `v2` [before the pilot opens and before any match counts]
 - **The size of a point is a judgment.** One person chose "a 1.0 gap means about 11-4". It is about side-out games, and rally games use it without evidence of their own.
 - **Groups that never play each other can't be compared,** even if their numbers match.
 
-The guide lists [more weaknesses](how-ratings-work.md#what-we-know-is-weak), and the engine lists [those of `v2`](https://github.com/openpickleball/engine/blob/v1.2.0/PARAMETERS.md#known-weaknesses).
+The guide to [how OPEN ratings work](how-ratings-work.md) lists [more weaknesses](how-ratings-work.md#what-we-know-is-weak), and the engine lists [those of `v2`](https://github.com/openpickleball/engine/blob/v1.2.0/PARAMETERS.md#known-weaknesses).
 
 ## Check it yourself
 
