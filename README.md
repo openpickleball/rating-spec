@@ -25,6 +25,7 @@ The spec says how an OPEN rating is calculated: the inputs it uses, the math, th
 | `docs/how-ratings-work.md` | A plain-language guide to the method planned for the pilot |
 | `docs/pilot-method.md` | The engine and settings the pilot uses, which are not a spec version |
 | `spec/` | The spec itself, one file per published version |
+| `pilot/` | The exact method behind OPEN's pilot ratings, which is not an official version |
 | `rfcs/` | Proposals to change the spec, numbered in order |
 | `CHANGELOG.md` | Every published version and what changed |
 

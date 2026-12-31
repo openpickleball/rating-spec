@@ -2,7 +2,7 @@
 
 This page names the exact method behind the ratings in OPEN's pilot, so that anyone can check it.
 
-> **This is not a rating spec, and pilot ratings are not official OPEN ratings.** No official version of the spec exists. Only the governing board can approve one, and it hasn't been seated. Pilot ratings are for testing. They may be wrong, and they can change a lot. Please don't use one to decide who can enter an event. The [pilot notice](https://github.com/openpickleball/.github/blob/main/PILOT.md) has the details.
+> **Pilot ratings are not official OPEN ratings.** No official version of the spec exists. Only the governing board can approve one, and it hasn't been seated. Pilot ratings are for testing. They may be wrong, and they can change a lot. Please don't use one to decide who can enter an event. The [pilot notice](https://github.com/openpickleball/.github/blob/main/PILOT.md) has the details.
 
 ## The settings
 
@@ -19,7 +19,9 @@ The engine is the program that calculates ratings. A parameter set is the list o
 
 The plan is to release `v2` [before the pilot opens and before any match counts](https://github.com/openpickleball/backend/blob/e371503caa3cabc25c43e7b222ffe6e470d708f3/docs/adr/0178-load-parameter-set-v2.md#order). On December 31, 2026, the public status showed no rating update yet.
 
-**The status also says `"spec_version": "1.0.0rc1"`.** That is a placeholder. No such version of the spec exists.
+**The exact method is frozen in the pilot spec [`pilot-1`](../pilot/pilot-1.md).** It is not an official version of the spec.
+
+**On December 31, 2026, the status still said `"spec_version": "1.0.0rc1"`.** That is a placeholder, and no such version exists. The plan is for ratings to name `pilot-1` instead, before any match counts ([backend#982](https://github.com/openpickleball/backend/issues/982)).
 
 ## What the planned settings mean
 
